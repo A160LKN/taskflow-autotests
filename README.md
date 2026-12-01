@@ -1,12 +1,21 @@
 # TaskFlow Autotests
 
-[![UI tests](https://github.com/A160LKN/taskflow-autotests/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/A160LKN/taskflow-autotests/actions/workflows/tests.yml)
+[![UI tests](https://github.com/A160LKN/taskflow-autotests/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/A160LKN/taskflow-autotests/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-3d5f8a)](LICENSE)
+
+[EN](README.en.md)
 
 UI-автотесты для моего приложения [TaskFlow](https://github.com/A160LKN/TaskFlow) — трекера задач на HTML, CSS и JavaScript.
 
 **Тестируемое приложение:** https://a160lkn.github.io/TaskFlow/
 
 **Allure-отчёт последнего прогона:** https://a160lkn.github.io/taskflow-autotests/
+
+## О проекте
+
+- **Назначение:** UI-автотесты для TaskFlow на Selenium и pytest.
+- **Какую задачу решает:** показать устойчивые UI-тесты с Page Object, независимые от порядка запуска, с отчётом Allure.
+- **Для кого:** начинающие инженеры по автоматизации тестирования.
+- **Статус:** завершён; прогон в CI с публикацией Allure-отчёта.
 
 ## Стек
 
@@ -81,3 +90,9 @@ HEADLESS=1 pytest
 # Allure-отчёт
 allure serve allure-results
 ```
+
+## Авторство и лицензия
+
+© 2026 Айбол Казбаев. Исходный код открыт по лицензии MIT ([LICENSE](LICENSE)): его можно использовать, изменять и распространять при сохранении уведомления об авторских правах. Название проекта и его оформление лицензией не передаются.
+
+Вопросы и предложения — [aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/). Об уязвимостях — по [политике безопасности](https://github.com/A160LKN/.github/blob/main/SECURITY.md).
